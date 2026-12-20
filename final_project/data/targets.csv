@@ -1,0 +1,10 @@
+name,value,source
+quarterly_UE,0.268,"INSEE, Emploi chomage revenus du travail (2026 edition), quarterly transitions 2025, unemployed at t employed at t+1"
+quarterly_EU,0.019,"INSEE, same table, employed at t unemployed at t+1"
+EU_quarterly_15_24,0.054,"INSEE, same table, age 15-24"
+EU_quarterly_50_64,0.011,"INSEE, same table, age 50-64"
+unemployment_rate,0.077,"INSEE, unemployment rate 2025 (not targeted)"
+smic_over_median,0.625,"OECD minimum relative to median wage, France 2024 (via Eurofound)"
+share_at_smic,0.124,"DARES, employees concerned by the SMIC increase of 1 November 2024"
+share_at_floor_food_retail,0.355,"DARES, same publication, commerce a predominance alimentaire"
+share_at_floor_metallurgy,0.048,"DARES, same publication, industry (metallurgy: under 5 percent)"
